@@ -203,7 +203,7 @@ services:
       "
 
   imposter:
-    image: outofcoffee/imposter:4.9.3@sha256:ff25c8708944ec81a1992cd33433bbd032f12d64ded32ec1e6825810a5f2d5cb
+    image: outofcoffee/imposter:4.9.4@sha256:c8849907fd48de696d74bc418387de654f766a6b90d048eaf6f5b0cd704a535c
     ports:
       - "8090:8080"
     volumes:
